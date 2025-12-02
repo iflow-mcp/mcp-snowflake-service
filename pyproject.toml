@@ -1,6 +1,6 @@
 # Python project configuration / Python 项目配置
 [project]
-name = "mcp-server-snowflake"
+name = "iflow-mcp_mcp-server-snowflake"
 version = "0.1.0"
 description = "MCP server for interacting with Snowflake databases / 用于与 Snowflake 数据库交互的 MCP 服务器"
 readme = "README.md"
@@ -18,8 +18,8 @@ build-backend = "hatchling.build"  # Build backend / 构建后端
 
 # Build configuration / 构建配置
 [tool.hatch.build.targets.wheel]
-packages = ["src/mcp_server_snowflake"]  # Package location / 包位置
+packages = ["."]  # Package location / 包位置
 
 # Entry points / 入口点配置
 [project.scripts]
-mcp-server-snowflake = "mcp_server_snowflake.server:main"  # Command line entry / 命令行入口
+mcp-server-snowflake = "server:main"  # Command line entry / 命令行入口
